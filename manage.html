@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFind | Manage Property</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand"><h1>HomeFind</h1><p>Simple Real Estate Management</p></div>
+    <nav><a href="index.html">Home</a><a href="listings.html">Listings</a><a class="active" href="manage.html">Manage</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a></nav>
+</header>
+
+<main>
+    <section class="page-title">
+        <p class="eyebrow">RECORD MANAGEMENT</p>
+        <h2>Add or Update a Property</h2>
+        <p>This page demonstrates the create and update side of the property workflow.</p>
+    </section>
+
+    <section class="box form-layout">
+        <form action="saved.html" method="get">
+            <label for="property">Property Name</label>
+            <input id="property" name="property" type="text" placeholder="e.g. Green Valley House" required>
+
+            <label for="location">Location</label>
+            <input id="location" name="location" type="text" placeholder="e.g. Chandigarh" required>
+
+            <label for="price">Price (₹)</label>
+            <input id="price" name="price" type="number" min="1" placeholder="4500000" required>
+
+            <label for="type">Property Type</label>
+            <select id="type" name="type">
+                <option>Apartment</option><option>House</option><option>Plot</option>
+            </select>
+
+            <label for="status">Status</label>
+            <select id="status" name="status">
+                <option>Available</option><option>Pending</option><option>Sold</option>
+            </select>
+
+            <button type="submit">Save Property</button>
+        </form>
+
+        <div class="side-note">
+            <p class="eyebrow">CRUD WORKFLOW</p>
+            <h3>Create → Read → Update → Delete</h3>
+            <p><strong>Create:</strong> enter a new property.</p>
+            <p><strong>Read:</strong> view properties on the Listings page.</p>
+            <p><strong>Update:</strong> use this form to submit changed information.</p>
+            <p><strong>Delete:</strong> the admin page contains a delete control.</p>
+            <p class="note">The saved page now displays the submitted values, so your new entry is visible instead of disappearing.</p>
+        </div>
+    </section>
+
+    <section class="box">
+        <h2>Existing Sample Records</h2>
+        <div class="mini-table">
+            <div><strong>Modern Apartment</strong><span>Chandigarh</span><span>₹45,00,000</span><a href="property1.html">View</a></div>
+            <div><strong>Family House</strong><span>Mohali</span><span>₹72,00,000</span><a href="property2.html">View</a></div>
+            <div><strong>Residential Plot</strong><span>Ludhiana</span><span>₹30,00,000</span><a href="property3.html">View</a></div>
+        </div>
+    </section>
+</main>
+<footer><p>© 2026 HomeFind</p></footer>
+</body>
+</html>

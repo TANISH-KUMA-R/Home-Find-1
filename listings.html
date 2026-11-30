@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFind | Listings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand"><h1>HomeFind</h1><p>Simple Real Estate Management</p></div>
+    <nav>
+        <a href="index.html">Home</a><a class="active" href="listings.html">Listings</a>
+        <a href="manage.html">Manage</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-title">
+        <p class="eyebrow">PROPERTY DIRECTORY</p>
+        <h2>Property Listings</h2>
+        <p>Search the available sample records and open a separate details page for each property.</p>
+    </section>
+
+    <section class="box">
+        <form class="filter-form" action="listings.html">
+            <div>
+                <label for="location">Location</label>
+                <input id="location" name="location" type="text" placeholder="Chandigarh">
+            </div>
+            <div>
+                <label for="type">Type</label>
+                <select id="type" name="type">
+                    <option>All</option><option>Apartment</option><option>House</option><option>Plot</option>
+                </select>
+            </div>
+            <div>
+                <label for="status">Status</label>
+                <select id="status" name="status">
+                    <option>All</option><option>Available</option><option>Pending</option><option>Sold</option>
+                </select>
+            </div>
+            <button type="submit">Search</button>
+        </form>
+        <p class="note">The form demonstrates the search/filter interface. Dynamic filtering would require a backend or JavaScript.</p>
+    </section>
+
+    <section class="cards listing-grid">
+        <article class="card">
+            <div class="property-top apartment-bg"><img class="property-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Real photograph of a apartment property" loading="lazy"><span>Available</span></div>
+            <div class="card-body">
+                <h3>Modern Apartment</h3>
+                <p>Chandigarh • Apartment • 3 bedrooms</p>
+                <strong>₹45,00,000</strong>
+                <p class="available">● Available</p>
+                <a class="button" href="property1.html">View Details</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="property-top house-bg"><img class="property-photo" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Real photograph of a house property" loading="lazy"><span>Pending</span></div>
+            <div class="card-body">
+                <h3>Family House</h3>
+                <p>Mohali • House • 4 bedrooms</p>
+                <strong>₹72,00,000</strong>
+                <p class="pending">● Pending</p>
+                <a class="button" href="property2.html">View Details</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="property-top plot-bg"><img class="property-photo" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85" alt="Real photograph of a plot property" loading="lazy"><span>Sold</span></div>
+            <div class="card-body">
+                <h3>Residential Plot</h3>
+                <p>Ludhiana • Plot • 1800 sq. ft.</p>
+                <strong>₹30,00,000</strong>
+                <p class="sold">● Sold</p>
+                <a class="button" href="property3.html">View Details</a>
+            </div>
+        </article>
+    </section>
+</main>
+
+<footer><p>© 2026 HomeFind</p></footer>
+</body>
+</html>

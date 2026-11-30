@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFind | Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand"><h1>HomeFind</h1><p>Simple Real Estate Management</p></div>
+    <nav><a href="index.html">Home</a><a href="listings.html">Listings</a><a href="manage.html">Manage</a><a class="active" href="profile.html">Profile</a><a href="admin.html">Admin</a></nav>
+</header>
+<main>
+    <section class="page-title"><p class="eyebrow">USER ACCOUNT</p><h2>Profile</h2><p>Manage basic user information and account details.</p></section>
+    <section class="box profile-card">
+        <div class="avatar">A</div>
+        <div>
+            <h2>Adam</h2>
+            <p>adam@example.com</p>
+            <p><strong>Account Type:</strong> Buyer</p>
+            <button type="button">Edit Profile</button>
+        </div>
+    </section>
+    <section class="box">
+        <h2>Registration / Login</h2>
+        <form action="profile.html">
+            <label for="name">Full Name</label><input id="name" type="text" required>
+            <label for="email">Email</label><input id="email" type="email" required>
+            <label for="password">Password</label><input id="password" type="password" minlength="6" required>
+            <button type="submit">Register / Login</button>
+        </form>
+    </section>
+</main>
+<footer><p>© 2026 HomeFind</p></footer>
+</body>
+</html>

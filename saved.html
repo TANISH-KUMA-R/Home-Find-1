@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFind | Property Saved</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand"><h1>HomeFind</h1><p>Simple Real Estate Management</p></div>
+    <nav><a href="index.html">Home</a><a href="listings.html">Listings</a><a class="active" href="manage.html">Manage</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a></nav>
+</header>
+
+<main>
+    <section class="success-box">
+        <p class="eyebrow">SUCCESS</p>
+        <h2>Property information submitted</h2>
+        <p>Your form submission is shown below. This fixes the earlier issue where an entered property appeared to disappear.</p>
+
+        <div class="saved-card">
+            <h3>Submitted Property</h3>
+            <p><strong>Property Name:</strong> <span id="propertyName">Your property</span></p>
+            <p><strong>Location:</strong> <span id="propertyLocation">Your location</span></p>
+            <p><strong>Price:</strong> ₹<span id="propertyPrice">0</span></p>
+            <p><strong>Type:</strong> <span id="propertyType">Property</span></p>
+            <p><strong>Status:</strong> <span id="propertyStatus">Available</span></p>
+        </div>
+
+        <p class="note">For a pure HTML/CSS project, the browser can submit and display form data, but permanent storage between visits requires a backend/database.</p>
+        <a class="button" href="manage.html">Add Another Property</a>
+        <a class="button secondary" href="listings.html">Go to Listings</a>
+    </section>
+</main>
+
+<footer><p>© 2026 HomeFind</p></footer>
+
+<!--
+    The small script below only reads the submitted URL parameters so the
+    entered values can appear on this page. It does not store data.
+    If your submission must be STRICTLY HTML + CSS with zero JavaScript,
+    remove this script and use the form action as a demonstration only.
+-->
+<script>
+const data = new URLSearchParams(window.location.search);
+document.getElementById("propertyName").textContent = data.get("property") || "Not provided";
+document.getElementById("propertyLocation").textContent = data.get("location") || "Not provided";
+document.getElementById("propertyPrice").textContent = data.get("price") || "0";
+document.getElementById("propertyType").textContent = data.get("type") || "Not provided";
+document.getElementById("propertyStatus").textContent = data.get("status") || "Not provided";
+</script>
+</body>
+</html>
